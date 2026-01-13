@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramykas Marketing</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        /* 1. RESET & BASE STYLES */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background-color: #000000;
+            color: #d4ccb6; /* Soft off-white/gold from your screenshot */
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        /* 2. NAVIGATION */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            background: #000;
+        }
+        .logo { width: 80px; height: auto; }
+        .nav-links { list-style: none; display: flex; gap: 30px; }
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: 400;
+            border-bottom: 1px solid transparent;
+            transition: 0.3s;
+        }
+        .nav-links a:hover { border-bottom: 1px solid #fff; }
+
+        /* 3. HERO SECTION */
+        .hero {
+            padding: 100px 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            color: #d4ccb6;
+        }
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+        .guaranteed {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            margin-bottom: 50px;
+        }
+
+        /* 4. BUTTON */
+        .cta-button {
+            display: inline-block;
+            background-color: #000080; /* Deep Navy Blue */
+            color: #fff;
+            padding: 18px 45px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 60px;
+            transition: transform 0.2s;
+        }
+        .cta-button:hover { transform: scale(1.05); }
+
+        /* 5. SUB-TEXT */
+        .sub-text {
+            font-size: 1.4rem;
+            font-family: 'Playfair Display', serif;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .highlight { text-decoration: underline; }
+
+        /* MOBILE RESPONSIVENESS */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2rem; }
+            h2 { font-size: 1.8rem; }
+            .nav-links { display: none; } /* Simplified for mobile */
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo-container">
+            <img src="https://via.placeholder.com/80" alt="Ramykas Logo" class="logo">
+        </div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Free Marketing Analysis</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Newsletter</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h1>Your Brand deserves attention.</h1>
+        <h2>We know how to get it.</h2>
+        <p class="guaranteed">Guaranteed.</p>
+
+        <a href="#" class="cta-button">Yes, I Want That!</a>
+
+        <p class="sub-text">
+            <span class="highlight">Owning a Business is hard enough</span>, let alone focusing on every aspect.
+            <br><br>
+            Let us do the Marketing for you!
+        </p>
+    </section>
+
+</body>
+</html>
